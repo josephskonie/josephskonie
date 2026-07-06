@@ -1,6 +1,6 @@
 ## Hi, I'm Joseph
 
-I'm a software engineer at [Coefficient Giving](https://www.coefficientgiving.com/), where I build internal platforms, MCP servers, and AI agents.
+I'm an itnernal platform developer at [Coefficient Giving](https://www.coefficientgiving.org/), where I build automations, MCP servers, and AI agents.
 
 Outside of work I'm working through [ARENA 3.0](https://github.com/josephskonie/ARENA_3.0), a deep learning and AI safety curriculum, and building audio plugins in C++/JUCE for fun.
 
